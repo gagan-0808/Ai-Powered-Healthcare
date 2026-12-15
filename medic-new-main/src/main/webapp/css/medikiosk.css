@@ -1,0 +1,1235 @@
+/* =========================================================
+   MEDIKIOSK — Healthcare Design System & Styles
+   AI-Assisted Patient Case-Taking Platform
+   Clean, Modern Hospital SaaS & Kiosk UI
+   NO EMOJIS — Uses Bootstrap Icons & Professional Badges
+   ========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --mk-primary: #0284c7;
+  --mk-primary-dark: #0369a1;
+  --mk-primary-light: #e0f2fe;
+  --mk-secondary: #0f766e;
+  --mk-secondary-light: #ccfbf1;
+  --mk-bg-main: #f8fafc;
+  --mk-surface: #ffffff;
+  --mk-surface-subtle: #f1f5f9;
+  --mk-text-main: #0f172a;
+  --mk-text-muted: #64748b;
+  --mk-border: #e2e8f0;
+  --mk-border-focus: #38bdf8;
+  
+  --mk-high-bg: #fef2f2;
+  --mk-high-text: #b91c1c;
+  --mk-high-border: #fecaca;
+  
+  --mk-normal-bg: #f0fdf4;
+  --mk-normal-text: #15803d;
+  --mk-normal-border: #bbf7d0;
+
+  --mk-verified-bg: #eff6ff;
+  --mk-verified-text: #1d4ed8;
+  --mk-verified-border: #bfdbfe;
+
+  --mk-pending-bg: #fffbeb;
+  --mk-pending-text: #b45309;
+  --mk-pending-border: #fde68a;
+
+  --mk-radius-sm: 6px;
+  --mk-radius-md: 10px;
+  --mk-radius-lg: 14px;
+  --mk-radius-xl: 20px;
+
+  --mk-shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05);
+  --mk-shadow-md: 0 4px 12px rgba(15, 23, 42, 0.07);
+  --mk-shadow-lg: 0 10px 25px rgba(15, 23, 42, 0.08);
+
+  /* Ministry of Ayush (Government of India) Official Identity */
+  --ayush-primary: #046a38;
+  --ayush-primary-dark: #034b28;
+  --ayush-primary-light: #e8f5e9;
+  --ayush-saffron: #ff9933;
+  --ayush-saffron-dark: #c26100;
+  --ayush-saffron-light: #fff3e0;
+  --ayush-navy: #000080;
+  --ayush-gold: #d97706;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--mk-bg-main);
+  color: var(--mk-text-main);
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------------- Layout & Header ---------------- */
+.mk-navbar {
+  background: var(--mk-surface);
+  border-bottom: 1px solid var(--mk-border);
+  box-shadow: var(--mk-shadow-sm);
+  padding: 0.85rem 1.5rem;
+}
+
+.mk-brand {
+  font-weight: 700;
+  font-size: 1.35rem;
+  color: var(--mk-primary-dark);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.mk-brand-badge {
+  font-size: 0.72rem;
+  background: var(--mk-primary-light);
+  color: var(--mk-primary-dark);
+  padding: 0.2rem 0.5rem;
+  border-radius: var(--mk-radius-sm);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+/* ---------------- Cards & Surfaces ---------------- */
+.mk-card {
+  background: var(--mk-surface);
+  border: 1px solid var(--mk-border);
+  border-radius: var(--mk-radius-md);
+  box-shadow: var(--mk-shadow-sm);
+  padding: 1.5rem;
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.mk-card:hover {
+  box-shadow: var(--mk-shadow-md);
+}
+
+.mk-card-header {
+  border-bottom: 1px solid var(--mk-border);
+  padding-bottom: 1rem;
+  margin-bottom: 1.25rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ---------------- Touch & Kiosk Friendly Controls ---------------- */
+.mk-btn {
+  font-weight: 500;
+  padding: 0.65rem 1.35rem;
+  border-radius: var(--mk-radius-md);
+  border: 1px solid transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.15s ease-in-out;
+}
+
+.mk-btn-primary {
+  background: var(--mk-primary);
+  color: #ffffff;
+}
+.mk-btn-primary:hover {
+  background: var(--mk-primary-dark);
+  color: #ffffff;
+}
+
+.mk-btn-secondary {
+  background: var(--mk-surface-subtle);
+  color: var(--mk-text-main);
+  border-color: var(--mk-border);
+}
+.mk-btn-secondary:hover {
+  background: var(--mk-border);
+  color: var(--mk-text-main);
+}
+
+.mk-btn-lg {
+  padding: 0.95rem 1.85rem;
+  font-size: 1.05rem;
+  border-radius: var(--mk-radius-md);
+}
+
+.mk-btn-touch {
+  min-height: 54px;
+  min-width: 130px;
+}
+
+.mk-touch-option {
+  border: 2px solid var(--mk-border);
+  background: var(--mk-surface);
+  border-radius: var(--mk-radius-md);
+  padding: 1.15rem 1.25rem;
+  font-size: 1.05rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.mk-touch-option:hover {
+  border-color: var(--mk-primary);
+  background: var(--mk-primary-light);
+}
+
+.mk-touch-option.selected {
+  border-color: var(--mk-primary);
+  background: var(--mk-primary-light);
+  color: var(--mk-primary-dark);
+  font-weight: 600;
+}
+
+/* ---------------- Badges & Triage Indicators (No Emojis) ---------------- */
+.mk-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.3rem 0.65rem;
+  border-radius: var(--mk-radius-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  border: 1px solid transparent;
+}
+
+.mk-badge-high {
+  background: var(--mk-high-bg);
+  color: var(--mk-high-text);
+  border-color: var(--mk-high-border);
+}
+
+.mk-badge-normal {
+  background: var(--mk-normal-bg);
+  color: var(--mk-normal-text);
+  border-color: var(--mk-normal-border);
+}
+
+.mk-badge-verified {
+  background: var(--mk-verified-bg);
+  color: var(--mk-verified-text);
+  border-color: var(--mk-verified-border);
+}
+
+.mk-badge-pending {
+  background: var(--mk-pending-bg);
+  color: var(--mk-pending-text);
+  border-color: var(--mk-pending-border);
+}
+
+/* ---------------- Red-Flag Safety Alert Banner ---------------- */
+.mk-red-flag-box {
+  background: var(--mk-high-bg);
+  border: 1px solid var(--mk-high-border);
+  border-left: 5px solid var(--mk-high-text);
+  border-radius: var(--mk-radius-md);
+  padding: 1.15rem 1.35rem;
+  margin-bottom: 1.25rem;
+}
+
+.mk-red-flag-title {
+  color: var(--mk-high-text);
+  font-weight: 700;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* ---------------- Medical Timeline ---------------- */
+.mk-timeline {
+  position: relative;
+  padding-left: 2rem;
+  margin-top: 1rem;
+}
+
+.mk-timeline::before {
+  content: '';
+  position: absolute;
+  left: 9px;
+  top: 6px;
+  bottom: 6px;
+  width: 2px;
+  background: var(--mk-border);
+}
+
+.mk-timeline-item {
+  position: relative;
+  margin-bottom: 1.25rem;
+}
+
+.mk-timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -2rem;
+  top: 5px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--mk-primary);
+  border: 2px solid var(--mk-surface);
+  box-shadow: 0 0 0 2px var(--mk-primary-light);
+}
+
+.mk-timeline-date {
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: var(--mk-primary-dark);
+}
+
+.mk-timeline-text {
+  font-size: 0.95rem;
+  color: var(--mk-text-main);
+  margin-top: 0.2rem;
+}
+
+/* ---------------- Structured Clinical Summary Sections ---------------- */
+.mk-summary-block {
+  background: var(--mk-surface-subtle);
+  border: 1px solid var(--mk-border);
+  border-radius: var(--mk-radius-md);
+  padding: 1rem 1.25rem;
+  margin-bottom: 0.85rem;
+}
+
+.mk-summary-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--mk-text-muted);
+  letter-spacing: 0.04em;
+  margin-bottom: 0.35rem;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.mk-summary-value {
+  font-size: 0.98rem;
+  font-weight: 500;
+  color: var(--mk-text-main);
+}
+
+/* ---------------- Doctor Dashboard Sidebar ---------------- */
+.mk-doctor-layout {
+  display: flex;
+  min-height: calc(100vh - 65px);
+}
+
+.mk-doctor-sidebar {
+  width: 260px;
+  background: var(--mk-surface);
+  border-right: 1px solid var(--mk-border);
+  padding: 1.5rem 1rem;
+  flex-shrink: 0;
+}
+
+.mk-sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  color: var(--mk-text-muted);
+  border-radius: var(--mk-radius-md);
+  font-weight: 500;
+  text-decoration: none;
+  margin-bottom: 0.35rem;
+  transition: all 0.15s ease;
+}
+
+.mk-sidebar-link:hover, .mk-sidebar-link.active {
+  background: var(--mk-primary-light);
+  color: var(--mk-primary-dark);
+  font-weight: 600;
+}
+
+.mk-doctor-content {
+  flex-grow: 1;
+  padding: 2rem;
+  background: var(--mk-bg-main);
+  overflow-y: auto;
+}
+
+/* ---------------- Microphone / Voice Recognition Pulse ---------------- */
+.mk-mic-btn {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--mk-border);
+  background: var(--mk-surface);
+  color: var(--mk-primary);
+  font-size: 1.25rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.mk-mic-btn:hover {
+  background: var(--mk-primary-light);
+  border-color: var(--mk-primary);
+}
+
+.mk-mic-btn.recording {
+  background: var(--mk-high-bg);
+  color: var(--mk-high-text);
+  border-color: var(--mk-high-text);
+  animation: pulse-ring 1.5s infinite;
+}
+
+@keyframes pulse-ring {
+  0% { box-shadow: 0 0 0 0 rgba(185, 28, 28, 0.4); }
+  70% { box-shadow: 0 0 0 10px rgba(185, 28, 28, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(185, 28, 28, 0); }
+}
+
+/* ---------------- Verification Stamp Box ---------------- */
+.mk-verified-stamp {
+  border: 2px dashed var(--mk-verified-border);
+  background: var(--mk-verified-bg);
+  padding: 1.25rem;
+  border-radius: var(--mk-radius-md);
+  text-align: center;
+  color: var(--mk-verified-text);
+}
+
+/* =========================================================
+   ACCESSIBILITY (WCAG 2.1 AA) & RESPONSIVE DESIGN SYSTEM
+   ========================================================= */
+
+/* ---------------- Focus States & Keyboard Accessibility ---------------- */
+:focus-visible {
+  outline: 3px solid var(--mk-primary) !important;
+  outline-offset: 3px !important;
+  box-shadow: 0 0 0 4px rgba(2, 132, 199, 0.25) !important;
+}
+
+/* Skip to Main Content link */
+.mk-skip-link {
+  position: absolute;
+  top: -120px;
+  left: 1.5rem;
+  background: var(--mk-primary-dark);
+  color: #ffffff !important;
+  padding: 0.85rem 1.75rem;
+  font-weight: 700;
+  font-size: 1rem;
+  border-radius: var(--mk-radius-md);
+  z-index: 99999;
+  text-decoration: none;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  transition: top 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.mk-skip-link:focus {
+  top: 1rem;
+}
+
+/* ---------------- Universal Accessibility Toolbar ---------------- */
+.mk-a11y-toolbar {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  background: var(--mk-surface-subtle);
+  border: 1px solid var(--mk-border);
+  border-radius: 30px;
+  padding: 0.2rem 0.4rem;
+}
+
+.mk-a11y-btn {
+  background: transparent;
+  border: none;
+  color: var(--mk-text-main);
+  padding: 0.25rem 0.55rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
+}
+
+.mk-a11y-btn:hover {
+  background: var(--mk-border);
+}
+
+.mk-a11y-btn.active {
+  background: var(--mk-primary);
+  color: #ffffff;
+}
+
+/* ---------------- Font Size Scaling ---------------- */
+html[data-font-size="lg"] {
+  font-size: 18px;
+}
+html[data-font-size="xl"] {
+  font-size: 20px;
+}
+
+/* ---------------- High Contrast Mode (WCAG AAA Ratio) ---------------- */
+body.mk-high-contrast {
+  --mk-bg-main: #000000;
+  --mk-surface: #0f172a;
+  --mk-surface-subtle: #1e293b;
+  --mk-text-main: #ffffff;
+  --mk-text-muted: #cbd5e1;
+  --mk-border: #ffffff;
+  --mk-primary: #38bdf8;
+  --mk-primary-dark: #7dd3fc;
+  --mk-primary-light: #0c4a6e;
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+body.mk-high-contrast .mk-card,
+body.mk-high-contrast .mk-navbar,
+body.mk-high-contrast .mk-doctor-sidebar,
+body.mk-high-contrast .mk-summary-block,
+body.mk-high-contrast .p-3.bg-light,
+body.mk-high-contrast .table {
+  background-color: #0b1329 !important;
+  border: 2px solid #ffffff !important;
+  color: #ffffff !important;
+}
+
+body.mk-high-contrast .mk-touch-option {
+  background-color: #0f172a !important;
+  border: 2px solid #ffffff !important;
+  color: #ffffff !important;
+}
+
+body.mk-high-contrast .mk-touch-option.selected {
+  background-color: #0369a1 !important;
+  border-color: #38bdf8 !important;
+  color: #ffffff !important;
+}
+
+body.mk-high-contrast .text-muted,
+body.mk-high-contrast .text-dark,
+body.mk-high-contrast .form-label,
+body.mk-high-contrast h1,
+body.mk-high-contrast h2,
+body.mk-high-contrast h3,
+body.mk-high-contrast h4,
+body.mk-high-contrast h5,
+body.mk-high-contrast h6 {
+  color: #ffffff !important;
+}
+
+body.mk-high-contrast .form-control,
+body.mk-high-contrast .form-select {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  border: 2px solid #ffffff !important;
+}
+
+body.mk-high-contrast .form-control:focus,
+body.mk-high-contrast .form-select:focus {
+  border-color: #38bdf8 !important;
+  box-shadow: 0 0 0 3px #38bdf8 !important;
+}
+
+/* ---------------- Tap Target Sizes for Kiosk & Touch (48px+ minimum) ---------------- */
+.mk-touch-option {
+  min-height: 56px;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.btn, .mk-btn, .form-control, .form-select {
+  min-height: 48px;
+}
+
+.btn-sm, .mk-btn-sm {
+  min-height: 38px;
+}
+
+/* ---------------- Responsive Tables ---------------- */
+.mk-table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--mk-border);
+  border-radius: var(--mk-radius-md);
+  background: var(--mk-surface);
+}
+
+.mk-table-responsive table {
+  margin-bottom: 0;
+  min-width: 680px;
+}
+
+/* ---------------- Mobile Sticky Actions & Layouts ---------------- */
+@media (max-width: 991.98px) {
+  .mk-doctor-layout {
+    flex-direction: column;
+  }
+  
+  .mk-doctor-sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid var(--mk-border);
+    padding: 1rem 1.25rem;
+    display: none;
+  }
+  
+  .mk-doctor-sidebar.show {
+    display: block;
+    animation: mkSlideDown 0.2s ease-out;
+  }
+  
+  .mk-doctor-content {
+    padding: 1.25rem 1rem;
+  }
+}
+
+@keyframes mkSlideDown {
+  from { opacity: 0; transform: translateY(-8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 767.98px) {
+  .mk-card {
+    padding: 1.15rem;
+    border-radius: var(--mk-radius-md);
+  }
+  
+  .mk-navbar {
+    padding: 0.75rem 1rem;
+  }
+  
+  .mk-brand {
+    font-size: 1.15rem;
+  }
+  
+  /* Touch options stack on mobile for clear tap targets */
+  .mk-touch-option {
+    padding: 0.95rem 1rem;
+    font-size: 0.98rem;
+  }
+  
+  /* Sticky bottom navigation for questionnaires */
+  .mk-sticky-mobile-actions {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: var(--mk-surface);
+    padding: 0.85rem 1rem;
+    border-top: 1px solid var(--mk-border);
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.1);
+    z-index: 1030;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .mk-has-sticky-actions {
+    padding-bottom: 85px !important;
+  }
+}
+
+/* ---------------- Reduced Motion Preference ---------------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* =========================================================
+   MINISTRY OF AYUSH (GOVERNMENT OF INDIA) THEME INTEGRATION
+   ========================================================= */
+
+/* Top National Tricolor Ribbon */
+.ayush-tricolor-strip {
+  height: 5px;
+  background: linear-gradient(90deg, #FF9933 0%, #FF9933 33.3%, #FFFFFF 33.3%, #FFFFFF 66.6%, #138808 66.6%, #138808 100%);
+  width: 100%;
+}
+
+/* Official Government of India Header Bar */
+.ayush-gov-bar {
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 0.5rem 1.5rem;
+  font-size: 0.82rem;
+  color: #1e293b;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ayush-gov-emblem-svg {
+  height: 42px;
+  width: auto;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.ayush-brand-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.ayush-brand-text {
+  line-height: 1.25;
+}
+
+.ayush-brand-text .hindi-title {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #046a38;
+}
+
+.ayush-brand-text .eng-title {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #1e293b;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.ayush-brand-text .sub-title {
+  font-size: 0.72rem;
+  color: #64748b;
+  font-weight: 500;
+}
+
+/* Ayush Grid & NAMASTE Integration Badges */
+.ayush-grid-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: #ecfdf5;
+  color: #046a38;
+  border: 1px solid #a7f3d0;
+  border-radius: 20px;
+  padding: 0.25rem 0.65rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.ayush-namaste-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: #fffbeb;
+  color: #b45309;
+  border: 1px solid #fde68a;
+  border-radius: 20px;
+  padding: 0.25rem 0.65rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+/* The 6 AYUSH System Stream Badges */
+.ayush-stream-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.85rem;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  border: 1px solid transparent;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.ayush-stream-ayurveda {
+  background: #ecfdf5;
+  color: #047857;
+  border-color: #a7f3d0;
+}
+
+.ayush-stream-yoga {
+  background: #eff6ff;
+  color: #1d4ed8;
+  border-color: #bfdbfe;
+}
+
+.ayush-stream-unani {
+  background: #fdf2f8;
+  color: #be185d;
+  border-color: #fbcfe8;
+}
+
+.ayush-stream-siddha {
+  background: #fffbeb;
+  color: #b45309;
+  border-color: #fde68a;
+}
+
+.ayush-stream-homoeo {
+  background: #f5f3ff;
+  color: #6d28d9;
+  border-color: #ddd6fe;
+}
+
+.ayush-stream-sowarigpa {
+  background: #f0fdfa;
+  color: #0f766e;
+  border-color: #99f6e4;
+}
+
+/* Ayush Systems Grid Card on Landing Page */
+.ayush-stream-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  background: #ffffff;
+  padding: 1.35rem;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.ayush-stream-card:hover {
+  border-color: #047857;
+  box-shadow: 0 10px 25px rgba(4, 120, 87, 0.12);
+  transform: translateY(-3px);
+}
+
+.ayush-stream-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+/* High Contrast mode support for Ayush bar */
+body.mk-high-contrast .ayush-gov-bar {
+  background-color: #050b14 !important;
+  border-bottom: 2px solid #ffffff !important;
+  color: #ffffff !important;
+}
+
+body.mk-high-contrast .ayush-brand-text .hindi-title,
+body.mk-high-contrast .ayush-brand-text .eng-title {
+  color: #ffffff !important;
+}
+
+body.mk-high-contrast .ayush-stream-card {
+  background-color: #0f172a !important;
+  border: 2px solid #ffffff !important;
+  color: #ffffff !important;
+}
+
+/* =========================================================
+   NEW MODERN CLINICAL WORKSTATION & PATIENT KIOSK THEME
+   Bespoke Healthcare Aesthetic — Distinct from AI PPTs
+   ========================================================= */
+
+/* Deep Clinical Doctor Workstation Sidebar */
+.mk-doctor-sidebar {
+  background: linear-gradient(180deg, #0b132b 0%, #1c2541 100%);
+  color: #f8fafc;
+  border-right: 1px solid #1e293b;
+  box-shadow: 2px 0 16px rgba(11, 19, 43, 0.15);
+}
+
+.mk-doctor-sidebar .mk-sidebar-link {
+  color: #94a3b8;
+  font-weight: 500;
+  border-radius: 8px;
+  padding: 0.65rem 0.9rem;
+  margin-bottom: 0.35rem;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  text-decoration: none;
+}
+
+.mk-doctor-sidebar .mk-sidebar-link:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.08);
+  transform: translateX(3px);
+}
+
+.mk-doctor-sidebar .mk-sidebar-link.active {
+  background: #2563eb;
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
+}
+
+/* High-Density Clinical Metric Cards */
+.mk-metric-telemetry {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.15rem;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
+}
+
+.mk-metric-telemetry::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: #2563eb;
+}
+
+.mk-metric-telemetry.metric-urgent::before {
+  background: #dc2626;
+}
+
+.mk-metric-telemetry.metric-verified::before {
+  background: #059669;
+}
+
+.mk-metric-telemetry.metric-pending::before {
+  background: #d97706;
+}
+
+/* Monospace Clinical Token Pill */
+.mk-token-badge {
+  font-family: 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-weight: 700;
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  background: #f1f5f9;
+  color: #0f172a;
+  border: 1px solid #cbd5e1;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+}
+
+/* ---------------- AI Conversational Intake Chat Stream ---------------- */
+.mk-chat-stream {
+  max-height: 460px;
+  overflow-y: auto;
+  padding: 1.25rem;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.mk-chat-msg {
+  display: flex;
+  gap: 0.75rem;
+  max-width: 85%;
+  animation: mkFadeSlide 0.3s ease;
+}
+
+.mk-chat-msg.msg-ai {
+  align-self: flex-start;
+}
+
+.mk-chat-msg.msg-user {
+  align-self: flex-end;
+  flex-direction: row-reverse;
+}
+
+.mk-chat-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+.msg-ai .mk-chat-avatar {
+  background: #0284c7;
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(2, 132, 199, 0.25);
+}
+
+.msg-user .mk-chat-avatar {
+  background: #1e293b;
+  color: #ffffff;
+}
+
+.mk-chat-bubble {
+  padding: 0.85rem 1.15rem;
+  border-radius: 16px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  position: relative;
+}
+
+.msg-ai .mk-chat-bubble {
+  background: #ffffff;
+  color: #0f172a;
+  border: 1px solid #e2e8f0;
+  border-bottom-left-radius: 4px;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+}
+
+.msg-user .mk-chat-bubble {
+  background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
+  color: #ffffff;
+  border-bottom-right-radius: 4px;
+  box-shadow: 0 4px 12px rgba(2, 132, 199, 0.25);
+}
+
+/* Tactile Quick-Response Touch Chips */
+.mk-touch-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.mk-touch-chip {
+  background: #ffffff;
+  border: 1.5px solid #cbd5e1;
+  color: #1e293b;
+  font-weight: 600;
+  font-size: 0.88rem;
+  padding: 0.55rem 1rem;
+  border-radius: 24px;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.mk-touch-chip:hover {
+  background: #e0f2fe;
+  border-color: #0284c7;
+  color: #0369a1;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(2, 132, 199, 0.15);
+}
+
+.mk-touch-chip.chip-active {
+  background: #0284c7;
+  border-color: #0284c7;
+  color: #ffffff;
+}
+
+/* Voice Microphone Pulsing Indicator */
+.mk-mic-pulse-btn {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: none;
+  background: #0284c7;
+  color: #ffffff;
+  font-size: 1.35rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  position: relative;
+}
+
+.mk-mic-pulse-btn.recording {
+  background: #dc2626 !important;
+  animation: mkMicGlow 1.5s infinite;
+}
+
+@keyframes mkMicGlow {
+  0% { box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.6); }
+  70% { box-shadow: 0 0 0 16px rgba(220, 38, 38, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(220, 38, 38, 0); }
+}
+
+/* ---------------- AYUSH Dashavidha Pariksha 10-Fold Grid ---------------- */
+.mk-dashavidha-container {
+  border: 1px solid #a7f3d0;
+  background: #f0fdf4;
+  border-radius: 14px;
+  padding: 1.5rem;
+  position: relative;
+}
+
+.mk-dashavidha-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1.5px solid #bbf7d0;
+}
+
+.mk-dashavidha-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.mk-dashavidha-item {
+  background: #ffffff;
+  border: 1px solid #d1fae5;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 1px 3px rgba(5, 150, 105, 0.05);
+}
+
+.mk-dashavidha-item-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #065f46;
+  margin-bottom: 0.35rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.mk-dashavidha-item-val {
+  font-weight: 600;
+  color: #0f172a;
+  font-size: 0.95rem;
+  margin-bottom: 0.3rem;
+}
+
+.mk-dashavidha-item-desc {
+  font-size: 0.78rem;
+  color: #64748b;
+  line-height: 1.4;
+}
+
+/* ---------------- Drug-Drug Interaction (DDI) Warning Cards ---------------- */
+.mk-ddi-alert-card {
+  border: 1.5px solid #fca5a5;
+  background: #fff5f5;
+  border-radius: 12px;
+  padding: 1.25rem;
+  margin-bottom: 1.25rem;
+  position: relative;
+}
+
+.mk-ddi-alert-card.ddi-critical {
+  border-color: #ef4444;
+  background: #fef2f2;
+}
+
+.mk-ddi-badge-critical {
+  background: #dc2626;
+  color: #ffffff;
+  font-weight: 700;
+  padding: 0.25rem 0.65rem;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  letter-spacing: 0.5px;
+}
+
+.mk-ddi-badge-major {
+  background: #ea580c;
+  color: #ffffff;
+  font-weight: 700;
+  padding: 0.25rem 0.65rem;
+  border-radius: 6px;
+  font-size: 0.75rem;
+}
+
+.mk-ddi-pair-pill {
+  font-weight: 700;
+  color: #991b1b;
+  font-size: 1rem;
+}
+
+/* ---------------- Chronological Medical Timeline ---------------- */
+.mk-timeline-track {
+  position: relative;
+  padding-left: 28px;
+  margin: 1.5rem 0;
+}
+
+.mk-timeline-track::before {
+  content: '';
+  position: absolute;
+  top: 6px;
+  left: 10px;
+  bottom: 6px;
+  width: 2px;
+  background: #cbd5e1;
+}
+
+.mk-timeline-node {
+  position: relative;
+  margin-bottom: 1.5rem;
+}
+
+.mk-timeline-node::before {
+  content: '';
+  position: absolute;
+  top: 4px;
+  left: -24px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #2563eb;
+  border: 3px solid #ffffff;
+  box-shadow: 0 0 0 2px #2563eb;
+}
+
+.mk-timeline-node.node-acute::before {
+  background: #dc2626;
+  box-shadow: 0 0 0 2px #dc2626;
+}
+
+.mk-timeline-node.node-lab::before {
+  background: #0d9488;
+  box-shadow: 0 0 0 2px #0d9488;
+}
+
+.mk-timeline-year {
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: #64748b;
+  margin-bottom: 0.25rem;
+}
+
+.mk-timeline-desc {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 0.85rem 1rem;
+  font-size: 0.92rem;
+  color: #0f172a;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.03);
+}
+
+@keyframes mkFadeSlide {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+
